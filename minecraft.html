@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft Zone</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.7), #000),
+                  url("backmin.jpg") no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+      background: rgba(0,0,0,0.6);
+    }
+
+    header h1 {
+      font-size: 50px;
+      margin: 0;
+      color: #39ff14;
+      text-shadow: 0 0 15px #39ff14;
+    }
+
+    header .underline {
+      width: 120px;
+      height: 3px;
+      background: white;
+      margin: 20px auto 10px;
+      border-radius: 2px;
+    }
+
+    header .subtitle {
+      font-size: 20px;
+      color: #eee;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .section {
+      max-width: 700px;
+      margin: 40px auto;
+      text-align: center;
+    }
+
+    .section img {
+      width: 45%;   
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .section img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #39ff14;
+    }
+
+    .paragraph {
+      display: none;
+      margin-top: 15px;
+      background: rgba(0,0,0,0.75);
+      padding: 15px;
+      border-radius: 10px;
+      font-size: 18px;
+      line-height: 1.5;
+      animation: fadeIn 0.4s ease;
+    }
+
+    .paragraph.show {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>⛏ Minecraft Zone ⛏</h1>
+    <div class="underline"></div>
+    <p class="subtitle">
+      Welcome to the Minecraft Page.
+    </p>
+  </header>
+
+  <div class="section">
+    <img src="min1.jpg" alt="Minecraft 1" data-info="Single player was the first time I played the game in Java Edition. I think version 1.14 had just been released two days earlier. I was so scared to see the mobs—and believe me, even in Creative mode it was scary. I still remember the first house I built: 30×10 blocks, made of wood, with a roof. Just a big cube, and it was dark inside. The first time I saw mobs was there—the red eyes of a spider made me quit the game on my very first day.
+
+After a while, I started building more. I still remember the police station I built in a flat world at 4-block altitude, right next to a village. Like any other player, my first time killing the dragon was sooo easy. Yeah, it was Creative mode—I killed him with TNT blocks and flint and steel. That’s when I thought, “I can do this in Survival mode.”
+
+On Easy difficulty, I tried a lot, but the game still played hard with me. I suffered. After a couple of weeks, I finally managed to open the End portal—after being killed 20+ times by creepers, skeletons, spiders, and even endermen. After entering the portal, I somehow jumped into the void—I don’t even remember how it happened. I think I was trying to climb up those obsidian towers. Every tower cost me 5+ deaths, either from falling or exploding the crystals too close. I thought I couldn’t place water in the End, like in the Nether.
+
+The Ender Dragon was tough, especially when I got close and got knocked away by just a touch. But in the end, I killed him with an iron sword—no enchantments, just a plain sword. And that was it. Nothing too special, but that was my first real single-player story.">
+    <p class="paragraph"></p>
+  </div>
+
+  <div class="section">
+    <img src="min2.jpg" alt="Minecraft 2" data-info="A lot of friends told me to play Minecraft on a server. I don’t remember my very first time in multiplayer, but what I’m sure of is that I played with Abdennour Bechlagem in my first steps into glory. I still remember the old 1.10 Java server with Abdou and Brahim. My way of playing was normal—lots of deaths and falls.
+
+The moment I remember most was when I was in a cave with Abdou. I tried to act tough with an Enderman… but yeah, he cooked me. He killed me well. Another big memory was building a mob farm along the mountainside with Abdou. It didn’t work properly—I still don’t know why—but it was a good time.
+
+We, the best triple gamers, even managed to find the End portal. But we never entered the End. I guess it was because of me and Brahim, always trying to move on to modern versions like 1.19. I can’t forget how Abdou reacted when I told him to go play 1.19—he couldn’t run it on his potato PC. I still regret that we didn’t finish the 1.10 Ender Dragon mission, but it’s fine.
+
+When I got my first phone, I was so happy. Since I was far from home, I downloaded Minecraft there. Abdou told me we could play together on a server. That was so much fun—we played multiple maps like One Block, Bottle Island, and many different versions. And then came Brahim’s unforgettable Java/Bedrock server. I still remember when Abdou and I destroyed Brahim’s house—he still hasn’t forgotten that, I’m sure.
+
+That glitchy server had 5 players: me, Abdou, Brahim, Mohammed, and his younger brother. We played a lot. We even entered Boustane Remomentoum and met the Warden. It was so fun, so special. Thanks to them for all those great times. Behind the screen, you can find more about all of them in the /games/ page.">
+    <p class="paragraph"></p>
+  </div>
+
+  <div class="section">
+    <img src="min3.jpg" alt="Minecraft 3" data-info="Survive the night and fight off creepers, skeletons, and zombies.">
+    <p class="paragraph"></p>
+  </div>
+
+  <div class="section">
+    <img src="min4.jpg" alt="Minecraft 4" data-info="Adventure with friends in multiplayer and create epic stories together.">
+    <p class="paragraph"></p>
+  </div>
+
+  <script>
+    const sections = document.querySelectorAll(".section");
+
+    sections.forEach(section => {
+      const img = section.querySelector("img");
+      const para = section.querySelector(".paragraph");
+
+      img.addEventListener("click", () => {
+        // toggle this paragraph only
+        if (para.classList.contains("show")) {
+          para.classList.remove("show");
+        } else {
+          para.textContent = img.getAttribute("data-info");
+          para.classList.add("show");
+        }
+      });
+    });
+  </script>
+</body>
+</html>

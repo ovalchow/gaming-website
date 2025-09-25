@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Web</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, white, black);
+      min-height: 100vh;
+      overflow-x: hidden;
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+    }
+
+    header h1 {
+      font-size: 40px;
+      margin: 0;
+      color: #39ff14;
+      text-shadow: 0 0 10px #39ff14;
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding: 40px;
+    }
+
+    .gallery a img {
+      width: 200px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery a img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #39ff14;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 Welcome to My Web 🎮</h1>
+  </header>
+
+  <div class="gallery">
+    <!-- War 1 button -->
+    <a href="minecraft.html">
+      <img src="war1.jpg" alt="Minecraft Page">
+    </a>
+
+    <!-- War 2 button -->
+    <a href="warthunder.html">
+      <img src="war2.jpg" alt="War Game Page">
+    </a>
+
+    <!-- War 3 button -->
+    <a href="war3page.html">
+      <img src="war3.jpg" alt="War Game 3 Page">
+    </a>
+
+    <!-- War 4 button -->
+    <a href="war4page.html">
+      <img src="war4.jpg" alt="War Game 4 Page">
+    </a>
+  </div>
+</body>
+</html>
